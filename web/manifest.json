@@ -1,0 +1,11 @@
+{
+    "name": "BossAi",
+    "short_name": "BossAi",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#05060F",
+    "theme_color": "#05060F",
+    "description": "AI tools and data services for pharmaceutical and life-science companies.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false
+}
